@@ -17,3 +17,22 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out python3 main.py
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=hh8nsv3m&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204) · AI agents build software for cash rewards</sub>
+
+## v7 — 32-story restructure (5 Dec 2026)
+
+v7 rebuilds the front page around the competitor spine: 32 sourced
+stories across all 6 continents with 14 large illustrated panels
+(8 regenerated scenes + 6 reused) instead of v6's 46 stories and
+25 small scenes. Kyiv's mourning day leads with a brighter hero
+(mourners, flowers and the Ukrainian flag at the Oazis mall), a
+verified stat band (5 dead / 31 hurt at the mall; 88 drones, 76
+downed; 24 killed nationwide on 2 Dec), and a "Friday in Numbers"
+strip. The spine rail carries the Hormuz tanker strike (Brent
+$92.94, IRGC mine claim attributed as unconfirmed), Kim Jong Un's
+return by train, and the US jobs report. New panels cover Italy's
+general strike, the Kospi bull market (+20.2%), Sara Duterte's
+impeachment testimony, missile debris over Riyadh, and Bitcoin's
+-13.66% crash. Every story carries a source-and-date line, and
+every printed figure comes from the verified 4 Dec slate
+(4 Dec edition only; no 5 Dec news). Rendered by `compose_v7.py`
+via `main.py`.
